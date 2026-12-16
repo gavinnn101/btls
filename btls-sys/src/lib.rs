@@ -91,3 +91,7 @@ pub mod internal {
         ) -> c_int;
     }
 }
+
+#[cfg(test)]
+#[path = "../build/link_search.rs"]
+mod link_search;
